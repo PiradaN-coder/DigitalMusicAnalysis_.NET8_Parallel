@@ -1,0 +1,35 @@
+C:\Users\N11849967\OneDrive - Queensland University of Technology\2025S2\CAB401\Final Project\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.csproj.AssemblyReference.cache
+C:\Users\N11849967\OneDrive - Queensland University of Technology\2025S2\CAB401\Final Project\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\N11849967\OneDrive - Queensland University of Technology\2025S2\CAB401\Final Project\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\App.g.cs
+C:\Users\N11849967\OneDrive - Queensland University of Technology\2025S2\CAB401\Final Project\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis_MarkupCompile.cache
+C:\Users\N11849967\OneDrive - Queensland University of Technology\2025S2\CAB401\Final Project\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis_MarkupCompile.lref
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\DigitalMusicAnalysis.exe
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\DigitalMusicAnalysis.deps.json
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\DigitalMusicAnalysis.runtimeconfig.json
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\DigitalMusicAnalysis.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\DigitalMusicAnalysis.pdb
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\NAudio.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\NAudio.Asio.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\NAudio.Core.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\NAudio.Midi.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\NAudio.Wasapi.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\NAudio.WinForms.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\bin\x64\Release\net8.0-windows\NAudio.WinMM.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.csproj.AssemblyReference.cache
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\MainWindow.g.cs
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\App.g.cs
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis_MarkupCompile.cache
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis_MarkupCompile.lref
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\MainWindow.baml
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.g.resources
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.GeneratedMSBuildEditorConfig.editorconfig
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.AssemblyInfoInputs.cache
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.AssemblyInfo.cs
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.csproj.CoreCompileInputs.cache
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.sourcelink.json
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalM.5688DE9F.Up2Date
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\refint\DigitalMusicAnalysis.dll
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.pdb
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\DigitalMusicAnalysis.genruntimeconfig.cache
+C:\DigitalMusicAnalysis_.NET8_Parallel\DigitalMusicAnalysis\obj\x64\Release\net8.0-windows\ref\DigitalMusicAnalysis.dll
